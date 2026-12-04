@@ -3,43 +3,43 @@
     "full_name": "avmnu-sng/rspec-tracer",
     "stargazers_count": 177,
     "open_issues_count": 24,
-    "forks_count": 19
+    "forks_count": 18
   },
   {
     "full_name": "garrytan/gstack",
-    "stargazers_count": 143174,
-    "open_issues_count": 42,
-    "forks_count": 21114
+    "stargazers_count": 142477,
+    "open_issues_count": 51,
+    "forks_count": 21210
   },
   {
     "full_name": "kubevela/kubevela",
     "stargazers_count": 7933,
-    "open_issues_count": 178,
-    "forks_count": 1089
+    "open_issues_count": 184,
+    "forks_count": 1090
   },
   {
     "full_name": "guidewire-oss/fern-platform",
-    "stargazers_count": 457,
-    "open_issues_count": 101,
+    "stargazers_count": 456,
+    "open_issues_count": 102,
     "forks_count": 34
   },
   {
     "full_name": "makerever/rever",
-    "stargazers_count": 550,
+    "stargazers_count": 549,
     "open_issues_count": 8,
     "forks_count": 36
   },
   {
     "full_name": "gofr-dev/gofr",
-    "stargazers_count": 20775,
-    "open_issues_count": 202,
-    "forks_count": 1794
+    "stargazers_count": 20768,
+    "open_issues_count": 179,
+    "forks_count": 1797
   },
   {
     "full_name": "google/adk-python",
-    "stargazers_count": 22468,
-    "open_issues_count": 702,
-    "forks_count": 4484
+    "stargazers_count": 22534,
+    "open_issues_count": 727,
+    "forks_count": 4496
   },
   {
     "full_name": "go101/go101",
@@ -51,7 +51,7 @@
     "full_name": "godd0t/django-docker-quickstart",
     "stargazers_count": 247,
     "open_issues_count": 0,
-    "forks_count": 35
+    "forks_count": 36
   },
   {
     "full_name": "RomanHotsiy/commitgpt",
@@ -61,31 +61,31 @@
   },
   {
     "full_name": "remoteintech/remote-jobs",
-    "stargazers_count": 41234,
-    "open_issues_count": 14,
-    "forks_count": 3981
+    "stargazers_count": 41353,
+    "open_issues_count": 15,
+    "forks_count": 3986
   },
   {
     "full_name": "rohitg00/DevOps_Books",
-    "stargazers_count": 2169,
+    "stargazers_count": 2172,
     "open_issues_count": 5,
-    "forks_count": 1247
+    "forks_count": 1248
   },
   {
     "full_name": "jlevy/the-art-of-command-line",
-    "stargazers_count": 162873,
-    "open_issues_count": 258,
-    "forks_count": 14855
+    "stargazers_count": 162886,
+    "open_issues_count": 262,
+    "forks_count": 14853
   },
   {
     "full_name": "Developer-Y/cs-video-courses",
-    "stargazers_count": 85109,
+    "stargazers_count": 85117,
     "open_issues_count": 4,
-    "forks_count": 11686
+    "forks_count": 11683
   },
   {
     "full_name": "wisdompeak/LeetCode",
-    "stargazers_count": 6198,
+    "stargazers_count": 6197,
     "open_issues_count": 6,
     "forks_count": 1315
   },
@@ -97,21 +97,21 @@
   },
   {
     "full_name": "viraptor/reverse-interview",
-    "stargazers_count": 28671,
+    "stargazers_count": 28676,
     "open_issues_count": 23,
     "forks_count": 2105
   },
   {
     "full_name": "vivek9patel/vivek9patel.github.io",
-    "stargazers_count": 4326,
+    "stargazers_count": 4329,
     "open_issues_count": 0,
     "forks_count": 697
   },
   {
     "full_name": "otter-sec/anchor",
-    "stargazers_count": 5177,
-    "open_issues_count": 104,
-    "forks_count": 2023
+    "stargazers_count": 5175,
+    "open_issues_count": 106,
+    "forks_count": 2024
   },
   {
     "full_name": "solana-developers/solana-grants",
@@ -127,9 +127,9 @@
   },
   {
     "full_name": "InterviewReady/system-design-resources",
-    "stargazers_count": 18565,
+    "stargazers_count": 18568,
     "open_issues_count": 3,
-    "forks_count": 2514
+    "forks_count": 2515
   },
   {
     "full_name": "sladyn98/SRE-SWE-Notes",
@@ -145,14 +145,14 @@
   },
   {
     "full_name": "MichaelCade/90DaysOfDevOps",
-    "stargazers_count": 30967,
+    "stargazers_count": 30984,
     "open_issues_count": 12,
-    "forks_count": 6811
+    "forks_count": 6812
   },
   {
     "full_name": "openwisp/netdiff",
     "stargazers_count": 88,
-    "open_issues_count": 8,
+    "open_issues_count": 4,
     "forks_count": 45
   },
   {
@@ -164,8 +164,8 @@
   {
     "full_name": "openwisp/openwrt-openwisp-monitoring",
     "stargazers_count": 31,
-    "open_issues_count": 16,
-    "forks_count": 37
+    "open_issues_count": 14,
+    "forks_count": 38
   },
   {
     "full_name": "openwisp/openwisp-sentry-utils",
@@ -175,8 +175,8 @@
   },
   {
     "full_name": "openwrt/openwrt",
-    "stargazers_count": 29435,
-    "open_issues_count": 5056,
-    "forks_count": 13575
+    "stargazers_count": 29475,
+    "open_issues_count": 5126,
+    "forks_count": 13597
   }
 ]
